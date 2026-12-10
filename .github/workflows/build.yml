@@ -24,7 +24,7 @@ jobs:
           java-version: '17'
 
       - name: Extract Android project
-        run: unzip -o KeyboardGaul-Revisi.zip -d .
+        run: unzip -o KeyboardGaul-Upgrade-v3.zip -d .
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
