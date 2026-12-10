@@ -24,7 +24,7 @@ jobs:
           java-version: '17'
 
       - name: Extract project ZIP
-        run: unzip -o KeyboardGaul-Upgrade-v4.zip -d .
+        run: KeyboardGaul-Upgrade-v5.zip
 
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
